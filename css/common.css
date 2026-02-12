@@ -1,0 +1,246 @@
+/* FIFA Project - Common/Shared Styles */
+/*Styles used across multiple pages */
+
+/* ==================== CSS Variables ==================== */
+:root {
+    /* Colors */
+    --primary-gold: #BC9E5F;
+    --primary-black: #000000;
+    --primary-white: #FFFFFF;
+    --accent-blue: #00adee;
+    --accent-red: #b40505;
+    --text-gray: #a3a3a3;
+    --dark-bg: #20242d;
+    --footer-dark: rgb(27, 32, 32);
+    
+    /* Typography */
+    --font-primary: sans-serif;
+    --font-bebas: "Bebas Neue", cursive;
+    --font-amsterdam: "New Amsterdam", sans-serif;
+    
+    /* Spacing */
+    --padding-section: 40px 90px;
+    --padding-mobile: 20px 40px;
+    
+    /* Transitions */
+    --transition-standard: 0.3s ease;
+}
+
+/* ==================== Reset & Base ==================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-primary);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    cursor: pointer;
+    font-family: inherit;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ==================== Utility Classes ==================== */
+.hidden {
+    opacity: 0;
+    transform: translateY(20%);
+    transition: all 3s ease;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-left {
+    text-align: left;
+}
+
+.text-right {
+    text-align: right;
+}
+
+/* ==================== Common Button Styles ==================== */
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: var(--transition-standard);
+    border: none;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background: var(--accent-red);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #8a0404;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background: var(--accent-blue);
+    color: white;
+}
+
+.btn-secondary:hover {
+    background: #0099cc;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: var(--primary-black);
+}
+
+/* ==================== Common Animations ==================== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* ==================== Common Container ==================== */
+.container {
+    width: 100%;
+    max-width: 100%;
+}
+
+.wrapper {
+    padding: var(--padding-section);
+}
+
+/* ==================== Common Footer Styles ==================== */
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+.footer-links a {
+    color: var(--text-gray);
+    transition: var(--transition-standard);
+}
+
+.footer-links a:hover {
+    color: var(--accent-blue);
+}
+
+/* ==================== Responsive Breakpoints ==================== */
+@media screen and (max-width: 1200px) {
+    :root {
+        --padding-section: 40px 60px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    :root {
+        --padding-section: 30px 40px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    :root {
+        --padding-section: 20px 20px;
+    }
+}
+
+/* ==================== Loading State ==================== */
+.loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+/* ==================== Error/Success Messages ==================== */
+.message {
+    padding: 15px;
+    border-radius: 5px;
+    margin: 10px 0;
+}
+
+.message-success {
+    background: #4CAF50;
+    color: white;
+}
+
+.message-error {
+    background: #f44336;
+    color: white;
+}
+
+.message-warning {
+    background: #ff9800;
+    color: white;
+}
+
+.message-info {
+    background: var(--accent-blue);
+    color: white;
+}

@@ -1,0 +1,405 @@
+/* FIFA Project - Buy Page Styles */
+
+/* ==================== Base Styles ==================== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #000;
+    color: #fff;
+}
+
+/* ==================== Navigation Bar ==================== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: #111;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar .logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.navbar nav a {
+    color: #fff;
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+.navbar nav a:hover {
+    color: #00adee;
+}
+
+.navbar .signin {
+    background: #00adee;
+    padding: 8px 15px;
+    border-radius: 4px;
+}
+
+/* ==================== Main Heading Section ==================== */
+.Main-heading {
+    background: url('https://drop-assets.ea.com/images/d1iZKtkvdLY1jSh9pKCTP/040bfd750799a838f197d50e6878f896/paris-stadium.png?im=AspectCrop=%2816,9%29,xPosition=0.5,yPosition=0.5;Resize=(2560)&q=80') no-repeat center center;
+    background-size: cover;
+    height: 300px;
+    padding: 50px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: last baseline;
+}
+
+.Main-heading>.text-content>h1 {
+    color: white;
+    font-size: 40px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 0px;
+}
+
+.Main-heading>.text-content>p {
+    display: block;
+    color: white;
+    font-size: large;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+    margin: 0%;
+}
+
+.text-content {
+    display: flex;
+    flex-direction: column;
+}
+
+/* ==================== Buttons ==================== */
+.PO-btn {
+    color: white;
+    border: 2px solid whitesmoke;
+    background-color: #b40505;
+    border-radius: 20px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 25px;
+    white-space: nowrap;
+}
+
+.Buybtn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.btn-primary {
+    display: inline-block;
+    background: #ff4747;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-primary:hover {
+    background: #ff2a2a;
+}
+
+.pl-btn {
+    border: 2px solid whitesmoke;
+    background-color: #00adee;
+    border-radius: 20px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.features-heading {
+    color: #000000;
+    font-weight: bold;
+}
+
+/* ==================== Hero Section ==================== */
+.hero {
+    background-color: #111;
+    color: white;
+    padding: 40px 20px;
+}
+
+.hero-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin: auto;
+    gap: 40px;
+}
+
+.hero-left {
+    flex: 2;
+}
+
+.hero-left video {
+    width: 100%;
+    border-radius: 12px;
+    outline: none;
+}
+
+.hero-right {
+    flex: 1;
+    background: #1c1f2b;
+    padding: 20px;
+    border-radius: 12px;
+    max-width: 350px;
+}
+
+.hero-right img {
+    max-width: 100%;
+    border-radius: 12px;
+}
+
+.hero-right h2 {
+    margin-top: 15px;
+    font-size: 24px;
+}
+
+.hero-right .edition {
+    font-size: 16px;
+    color: #bbb;
+}
+
+.hero-right .price {
+    font-size: 24px;
+    color: #00ff99;
+    margin: 10px 0;
+}
+
+.hero-right .features {
+    margin-top: 20px;
+}
+
+.hero-right .features h4 {
+    margin-bottom: 8px;
+}
+
+.hero-right .features ul {
+    padding-left: 20px;
+    margin: 0;
+}
+
+/* ==================== Platforms Section ==================== */
+.platforms {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.platforms p {
+    margin: 0;
+    font-weight: bold;
+}
+
+.platforms ul {
+    list-style: none;
+    margin: 5px 0 0;
+    padding: 0;
+    font-size: 14px;
+}
+
+.platforms li {
+    margin: 2px 0;
+}
+
+/* ==================== Social Media Section ==================== */
+.space {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 5px;
+    text-decoration: double;
+    margin-left: 40px;
+    display: flex;
+    text-align: center;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+    text-align: center;
+}
+
+.social-icons img {
+    background-color: #fff;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    margin: 12px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.social-icons img:hover {
+    transform: scale(1.2);
+}
+
+/* ==================== Editions Section ==================== */
+.editions {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 50px 20px;
+    flex-wrap: wrap;
+    background: url(https://drop-assets.ea.com/images/4LpAOSloqLUSFwBItzjk4a/0394201178545b81333cf171cb146e82/fciq.png?) no-repeat center center;
+}
+
+.edition-card {
+    background: #1a1a1a;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    width: 300px;
+}
+
+.edition-card h3 {
+    margin-bottom: 10px;
+}
+
+.edition-card p {
+    font-size: 14px;
+    color: #aaa;
+}
+
+.edition-card button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #00adee;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* ==================== Features Section ==================== */
+.features-section {
+    background: url(https://drop-assets.ea.com/images/1zSAGUW4ouoI1Q4f6Wj8k8/7f793f77142314feb18f1c0819db3b33/FC25_REV_BONMATI_16x9_HIRES_CLEAN.jpg?) no-repeat center center;
+    padding: 40px 20px;
+}
+
+.features-section h2 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.features-heading {
+    color: #000000;
+    font-weight: bold;
+}
+
+.feature-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.feature {
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 8px;
+    width: 250px;
+    text-align: center;
+}
+
+/* ==================== About Game Section ==================== */
+.about-game {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    margin: 60px auto;
+    max-width: 1200px;
+    padding: 20px;
+}
+
+.about-left,
+.about-right {
+    flex: 1;
+}
+
+.about-left h2,
+.about-right h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #00adee;
+}
+
+.about-left p {
+    line-height: 1.6;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.about-right {
+    background: #1e1e1e;
+    color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+    overflow-y: auto;
+}
+
+.about-right h3 {
+    margin: 15px 0 10px;
+    color: #00ff99;
+}
+
+.about-right ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px;
+}
+
+.about-right ul li {
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+/* ==================== Footer Styles ==================== */
+.site-footer {
+    background: #111;
+    color: #bbb;
+    padding: 30px 60px;
+    font-size: 14px;
+}
+
+.site-footer a {
+    color: #bbb;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.site-footer a:hover {
+    color: #00adee;
+}
+
+.footer-top {
+    margin-bottom: 20px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 15px;
+}
+
+.footer-links {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}

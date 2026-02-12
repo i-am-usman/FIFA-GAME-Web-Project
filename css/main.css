@@ -1,0 +1,894 @@
+/* FIFA Project - Main Page Styles */
+
+/* ==================== Base Styles ==================== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0px;
+    font-family: sans-serif;
+}
+
+.container {
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+}
+
+.wrapper {
+    padding: 40px 90px;
+}
+
+/* ==================== Animations ==================== */
+@keyframes slide {
+    from {
+        background-position: 0%;
+    }
+    to {
+        background-position: 100%;
+    }
+}
+
+.hidden {
+    opacity: 0;
+    transform: translateY(20%);
+    transition: all 3s ease;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ==================== Header Section ==================== */
+.header {
+    width: 100%;
+    height: 60px;
+    display: flex;
+    background-color: rgb(255, 255, 255);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.header__logo {
+    width: 20%;
+    padding: 15px 20px 30px 10px;
+    margin: 0px 30px 0px 40px;
+}
+
+.header__logo--centered {
+    width: 100%;
+    text-align: center;
+    margin: 0;
+}
+
+.header__bottom {
+    width: 60%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.header__bottom button {
+    border: none;
+    color: #000000;
+    font-size: 17px;
+    font-weight: lighter;
+    padding: 10px;
+    background-color: white;
+}
+
+.header__left {
+    width: 20%;
+}
+
+/* ==================== Hero Section ==================== */
+.img-content {
+    position: relative;
+}
+
+.img-girl img {
+    width: 100%;
+    display: grid;
+    padding-top: 60px;
+}
+
+.img__main {
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    width: 400px;
+    padding: 70px 0px 40px 90px;
+}
+
+.img__logo img {
+    width: 100%;
+}
+
+.img__heading {
+    margin: 0%;
+    font-size: 30px;
+    font-weight: 900px;
+    font-family: "Bebas Neue";
+    font-size: 40px;
+}
+
+.img-content h4 {
+    font-family: Asap;
+    font-size: large;
+    margin-top: 5px;
+}
+
+/* ==================== Marquee Section ==================== */
+.murquee-content {
+    width: 100%;
+    height: 60px;
+    background-color: #BC9E5F;
+}
+
+marquee>* {
+    display: inline-block;
+    vertical-align: middle;
+    margin: 10px 20px;
+    flex-wrap: nowrap;
+}
+
+.murquee__main h4 {
+    font-size: 30px;
+    color: white;
+    font-family: "Bebas Neue";
+}
+
+/* ==================== FUT Details Section ==================== */
+.fut-detail {
+    width: 100%;
+    height: auto;
+    background-image: url(https://www.ea.com/_next/static/media/FC25_Base_BG.dca5e4d1.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    align-items: center;
+    color: white;
+    text-align: center;
+    font-size: 2rem;
+}
+
+.top-heading {
+    width: 100%;
+    padding: 50px 150px 15px;
+    text-align: left;
+    border-bottom: 2px solid rgb(164, 119, 11);
+}
+
+.mainHeading-content {
+    font-size: 1rem;
+    line-height: 1.0;
+}
+
+.fut_content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    width: 80%;
+    margin: auto;
+}
+
+.fut_content.reverse {
+    width: 80%;
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    color: white;
+}
+
+.futHero-image1 {
+    width: 60%;
+    display: flex;
+    justify-content: center;
+}
+
+.futHero-image1 img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    padding: 60px;
+    border-radius: 80px;
+}
+
+.futHero-detail {
+    text-align: left;
+    width: 50%;
+}
+
+.futHero-detail h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.futHero-detail p {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.fut_content_simple {
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    color: white;
+}
+
+.futHero-image2 {
+    width: 60%;
+    display: flex;
+    justify-content: center;
+}
+
+.futHero-image2 img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    padding: 60px;
+    border-radius: 80px;
+}
+
+.futHero-detail2 {
+    text-align: left;
+    width: 50%;
+}
+
+.futHero-detail2 h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.futHero-detail2 p {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+/* ==================== Secondary Hero Section ==================== */
+.hero-content {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    background-color: black;
+    position: relative;
+}
+
+.hero__main__logo {
+    width: 100%;
+}
+
+.hero__main img {
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    height: 100%;
+}
+
+.hero__data {
+    position: absolute;
+    color: aliceblue;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    left: 0;
+    top: 0;
+    padding: 70px 90px 40px 0px;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.hero__data h1 {
+    font-family: "Bebas Neue";
+    font-size: 40px;
+    margin: 0;
+}
+
+.hero__data p {
+    margin: 0px;
+}
+
+.hero__data button {
+    background-color: transparent;
+    margin: 0px;
+    width: 160px;
+    padding: 15px 10px;
+    border-radius: 10px;
+    font-size: 20px;
+    color: white;
+    margin-right: 210px;
+    border: 1px solid;
+    margin-bottom: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Asap;
+    font-weight: lighter;
+    margin-top: 20px;
+}
+
+/* ==================== Gallery Section ==================== */
+.gallery-content {
+    width: 100%;
+    background-image: url(https://media.contentapi.ea.com/content/dam/ea/fifa/fifa-23/common/f23-hmpg-section-xl.png.adapt.1920w.png);
+    background-size: cover;
+    padding: 40px 90px;
+}
+
+.gallery-content>h1 {
+    text-align: center;
+    font-family: "Bebas Neue";
+    font-size: 50px;
+}
+
+.gallery__main {
+    position: relative;
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.gallery__item {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+}
+
+.gallery__item p {
+    margin: 0 0 30px;
+}
+
+.gallery__item button {
+    margin: auto auto 0 0;
+    background: none;
+    border: 2px solid;
+    padding: 16px 24px;
+    border-radius: 5px;
+    font-size: 18px;
+}
+
+.gallery__item img {
+    width: 100%;
+    height: auto;
+}
+
+/* ==================== Motion Section ==================== */
+.motion-content {
+    width: 100%;
+    position: relative;
+}
+
+.motion__robot {
+    width: 100%;
+    object-fit: cover;
+    height: 520px;
+    display: grid;
+}
+
+.motion__hypermotion {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    flex-wrap: nowrap;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.motion__text {
+    width: 100%;
+    font-size: 50px;
+    color: rgb(255, 255, 255);
+    font-family: "New Amsterdam";
+    margin: 0px;
+    text-align: center;
+}
+
+.motion__button {
+    background-color: transparent;
+    border: 2px solid;
+    padding: 16px 24px;
+    border-radius: 5px;
+    font-size: 18px;
+    color: white;
+    margin-top: 25px;
+}
+
+/* ==================== Section Menu ==================== */
+.section-content {
+    width: 100%;
+    background-color: #e8e1d5;
+    padding: 40px 90px;
+}
+
+.section-content>h1 {
+    text-align: center;
+    font-family: "New Amsterdam";
+    font-size: 50px;
+    width: 100%;
+}
+
+.section__main {
+    display: flex;
+    justify-content: space-between;
+}
+
+.section__menu {
+    border: 2px solid rgb(0, 0, 0);
+    width: 25%;
+    height: 200px;
+    padding: 20px;
+    background-color: #000000;
+    color: white;
+    font-family: "New Amsterdam";
+    font-size: 35px;
+    margin: 0%;
+}
+
+.section__menu p {
+    margin: 0;
+}
+
+.section__menu button {
+    background-color: transparent;
+    border: 2px solid;
+    padding: 16px 24px;
+    border-radius: 5px;
+    font-size: 18px;
+    color: white;
+}
+
+.section__button {
+    margin-top: 40px;
+}
+
+/* ==================== Stadium Section ==================== */
+.stadium-content {
+    width: 100%;
+    position: relative;
+}
+
+.stadium-content img {
+    width: 100%;
+    object-fit: cover;
+    height: 520px;
+    display: grid;
+}
+
+.stadium__main {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    flex-wrap: nowrap;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    color: white;
+}
+
+.stadium__main__icons {
+    height: 60px;
+    width: 100%;
+    background-image: url(https://media.contentapi.ea.com/content/dam/ea/fifa/fifa-23/authenticity/common/f23-auth-logos-ticker-all.png);
+    background-size: cover;
+    background-position: 0%;
+    animation-name: slide;
+    animation-duration: 30s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+.stadium__main button {
+    background-color: transparent;
+    border: 2px solid;
+    padding: 16px 24px;
+    border-radius: 5px;
+    font-size: 20px;
+    color: white;
+    margin-top: 25px;
+}
+
+.stadium__main h1 {
+    font-family: "New Amsterdam";
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+
+.stadium__main p {
+    font-size: 20px;
+}
+
+/* ==================== Last Content Section ==================== */
+.last-content {
+    width: 100%;
+    position: relative;
+}
+
+.last-content img {
+    width: 100%;
+    display: grid;
+}
+
+.last__main {
+    position: absolute;
+    top: 0%;
+    right: 0%;
+    width: 400px;
+    padding: 70px 90px 40px 0px;
+}
+
+.last__heading {
+    margin: 0%;
+    font-size: 30px;
+    font-weight: 900px;
+    color: white;
+    font-family: "Bebas Neue";
+    font-size: 40px;
+}
+
+.last-content h4 {
+    font-family: "Asap";
+    font-size: large;
+    margin-top: 5px;
+    color: white;
+}
+
+/* ==================== Heading Sections ==================== */
+.heading-content {
+    width: 100%;
+    height: 50px;
+    color: white;
+    background-color: #000000;
+    text-align: center;
+    font-size: 20px;
+}
+
+.heading-content h5 {
+    margin: 0;
+    padding: 15px;
+}
+
+/* ==================== Available Content ==================== */
+.available-content {
+    width: 100%;
+    background-color: #20242d;
+    color: white;
+    text-align: center;
+}
+
+.available-content a {
+    color: #FF5E0C;
+}
+
+.available-content p {
+    margin: 30px;
+    font-size: 18px;
+    display: flex;
+}
+
+.available__main {
+    padding: 10px 0px 10px 200px;
+}
+
+/* ==================== Footer Styles ==================== */
+.footer-content {
+    width: 100%;
+    background-color: rgb(27, 32, 32);
+    padding: 40px 200px;
+}
+
+.footer__main {
+    width: 45%;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+
+.footer__space {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer__main h5 {
+    font-size: 15px;
+    color: white;
+}
+
+.footer__main button {
+    border: none;
+    background-color: transparent;
+    font-size: 15px;
+    padding: 0px 0px 0px 5px;
+    gap: 20px;
+    color: #a3a3a3;
+}
+
+.footer__about {
+    width: 30%;
+    color: #ffffff;
+}
+
+.footer__about h5 {
+    font-size: 15px;
+    margin-left: 230px;
+}
+
+.footer__logo {
+    margin-left: 140px;
+}
+
+.footer__logo img {
+    width: 30px;
+    margin-right: 15px;
+}
+
+hr.new1 {
+    border-top: 0.5px solid #a3a3a3;
+    opacity: 0.5;
+}
+
+.last-logo {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 0px;
+}
+
+.footer__last {
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+    padding: 30px 200px 10px 200px;
+    display: flex;
+}
+
+.footer__last img {
+    object-fit: cover;
+    height: 50px;
+}
+
+.footer__last__left {
+    width: 60%;
+    padding: 15px;
+    justify-content: space-between;
+}
+
+.footer__last__left button {
+    border: none;
+    font-size: 20px;
+    background-color: transparent;
+    margin: 0px 5px 15px 0px;
+}
+
+.footer__last__right {
+    width: 30%;
+}
+
+.footer__last__right select {
+    padding: 20px;
+}
+
+.footer-end {
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+    padding: 0px 200px 40px 200px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer__end__left {
+    width: 50%;
+    margin-left: 50px;
+}
+
+.footer__end__left button {
+    border: none;
+    font-size: 15px;
+    margin: 10px 10px 0px 10px;
+    background-color: transparent;
+}
+
+.footer__end__right {
+    width: 20%;
+}
+
+.footer__end__right img {
+    margin-left: 2px;
+}
+
+/* ==================== Iframe Floating Video ==================== */
+.iframe-content {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 300px;
+    height: 170px;
+    z-index: 99;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.3);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.iframe__main {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}
+
+/* ==================== Mobile Menu / Slider ==================== */
+.menu_option {
+    display: block;
+    font-size: 17px;
+    font-weight: lighter;
+    padding: 10px;
+}
+
+.slider_logo {
+    background-color: #a3a3a3;
+    width: 100%;
+    padding: 10px;
+}
+
+.slider_top {
+    padding: 10px;
+    width: 100%;
+    display: flex;
+    background-color: #a3a3a3;
+}
+
+.slider_logo img {
+    width: 40%;
+}
+
+.slider_clossingLogo {
+    width: 15%;
+}
+
+.slider_clossingLogo button {
+    border-radius: 50%;
+    font-size: 20px;
+    height: 45px;
+    width: 100%;
+}
+
+.slider-content {
+    width: 30%;
+    height: 790px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    z-index: 1001;
+    top: 60px;
+    left: 0;
+    transition: 1s ease-out;
+    transform: translate(-100%);
+    visibility: hidden;
+    opacity: 0;
+}
+
+.slider-content.open {
+    transform: translate(0%);
+    visibility: visible;
+    opacity: 1;
+}
+
+.overlay {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(0, 0, 0, 0.7);
+    visibility: hidden;
+    z-index: 9999;
+}
+
+.overlay.visible {
+    visibility: visible;
+    opacity: 1;
+}
+
+.slider_data {
+    color: white;
+    padding: 10px;
+    border-bottom: 1px solid black;
+}
+
+.slider_data button {
+    display: block;
+    border: 0px;
+    background-color: white;
+    margin: 20px;
+    text-align: left;
+    font-size: 20px;
+}
+
+/* ==================== Responsive Media Queries ==================== */
+@media screen and (max-width:1040px) {
+    .header__bottom {
+        display: none;
+    }
+    .header__left {
+        display: none;
+    }
+    .header__logo {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+@media screen and (max-width:1109px) {
+    .img-girl img {
+        min-height: 500px;
+        object-fit: cover;
+    }
+}
+
+@media screen and (max-width:1021px) {
+    .hero__main__logo {
+        object-fit: cover;
+        object-position: 50%;
+    }
+    .hero__data {
+        padding-right: 0px;
+    }
+    .hero__data__wrapper {
+        font-size: 10px;
+        padding-right: 10px;
+        align-items: flex-start;
+    }
+    .hero__data__wrapper h2 {
+        font-size: 10px;
+    }
+    .hero__data__wrapper button {
+        margin-right: 0px;
+    }
+}
+
+@media screen and (max-width:1020px) {
+    .gallery__main {
+        display: flex;
+        flex-direction: column;
+    }
+    .gallery__item {
+        width: 100%;
+    }
+    .section__main {
+        flex-wrap: wrap;
+        gap: 20px
+    }
+    .section__menu {
+        width: 48%;
+    }
+}
+
+@media screen and (max-width:1000px) and (min-width:300px) {
+    .wrapper {
+        padding: 20px 40px;
+    }
+}
+
+@media screen and (max-width:779px) {
+    .section__menu {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width:760px) {
+    .hero__data {
+        align-items: center;
+    }
+}
